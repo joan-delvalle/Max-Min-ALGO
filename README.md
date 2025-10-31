@@ -1,1 +1,1 @@
-# Max-Min-ALGO
+# Max-Min-ALGO This program finds the smallest difference between the highest and lowest numbers among any group of k elements.It sorts the list, then checks all possible groups of size k to find the minimum unfairness value.
